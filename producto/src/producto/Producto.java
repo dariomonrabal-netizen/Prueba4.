@@ -1,5 +1,5 @@
 package producto;
-
+//fdsfsdfsdfsdffs
 // Borrar public
 class Producto {
 	float precio;// Atributo precio
